@@ -1,0 +1,25 @@
+
+Action: file_editor str_replace /app/frontend/src/App.js --old-str "          <h1
+            data-testid=\"hero-title\"
+            className=\"font-serif font-black uppercase tracking-tighter text-white leading-[0.85] text-[clamp(3rem,12vw,7rem)] flicker\"
+          >
+            Tales
+            <br />
+            from the
+            <br />
+            <span className=\"italic\">Quiet&nbsp;Dark.</span>
+          </h1>" --new-str "          <h1
+            data-testid=\"hero-title\"
+            className=\"font-serif font-black uppercase tracking-tighter text-white leading-[0.85] text-[clamp(3rem,12vw,7rem)] flicker\"
+          >
+            Deep
+            <br />
+            <span className=\"italic\">Forge.</span>
+          </h1>
+          <p
+            data-testid=\"hero-tagline\"
+            className=\"mt-6 text-xs sm:text-sm tracking-[0.3em] uppercase font-bold text-neutral-500 font-mono\"
+          >
+            ── Where Nightmares Are Hammered Into Words ──
+          </p>"
+Observation: Edit was successful.
